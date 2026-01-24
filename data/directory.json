@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "order": 1
+    },
+    {
+      "id": "code",
+      "name": "Code & Repos",
+      "order": 2
+    },
+    {
+      "id": "resources",
+      "name": "Resources",
+      "order": 3
+    }
+  ],
+  "links": [
+    {
+      "id": "1",
+      "name": "Research Paper Draft",
+      "url": "https://docs.google.com/document/d/example",
+      "categoryId": "documentation",
+      "order": 1
+    },
+    {
+      "id": "2",
+      "name": "Meeting Notes",
+      "url": "https://docs.google.com/document/d/example2",
+      "categoryId": "documentation",
+      "order": 2
+    },
+    {
+      "id": "3",
+      "name": "Project Requirements",
+      "url": "https://docs.google.com/document/d/example3",
+      "categoryId": "documentation",
+      "order": 3
+    },
+    {
+      "id": "4",
+      "name": "GitHub Repository",
+      "url": "https://github.com/kbf-thesis",
+      "categoryId": "code",
+      "order": 1
+    },
+    {
+      "id": "5",
+      "name": "Staging Server",
+      "url": "https://staging.example.com",
+      "categoryId": "code",
+      "order": 2
+    },
+    {
+      "id": "6",
+      "name": "ERPNext Instance",
+      "url": "https://erp.example.com",
+      "categoryId": "code",
+      "order": 3
+    },
+    {
+      "id": "7",
+      "name": "Style Guide",
+      "url": "https://docs.google.com/document/d/style",
+      "categoryId": "resources",
+      "order": 1
+    },
+    {
+      "id": "8",
+      "name": "References & Citations",
+      "url": "https://www.zotero.org/groups/example",
+      "categoryId": "resources",
+      "order": 2
+    },
+    {
+      "id": "9",
+      "name": "Design Assets",
+      "url": "https://www.figma.com/file/example",
+      "categoryId": "resources",
+      "order": 3
+    }
+  ]
+}

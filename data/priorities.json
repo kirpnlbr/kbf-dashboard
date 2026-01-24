@@ -1,0 +1,42 @@
+[
+  {
+    "member": "Bianca Magat",
+    "avatar": "/avatars/bianca.jpg",
+    "themes": [
+      "System Integration",
+      "ERPNext Customization"
+    ],
+    "currentFocus": "Finalizing API integration with warehouse module",
+    "nextUp": "Documentation of integration points"
+  },
+  {
+    "member": "Kodi Magadia",
+    "avatar": "/avatars/kodi.jpg",
+    "themes": [
+      "Quality Assurance",
+      "User Acceptance Testing"
+    ],
+    "currentFocus": "Preparing test cases for inventory flow",
+    "nextUp": "Coordinating UAT schedule with stakeholders"
+  },
+  {
+    "member": "Finomena Chang",
+    "avatar": "/avatars/finomena.jpg",
+    "themes": [
+      "Hardware Integration",
+      "IoT Sensors"
+    ],
+    "currentFocus": "Setting up sensor communication protocols",
+    "nextUp": "Testing sensor reliability and calibration"
+  },
+  {
+    "member": "Chantelle Anggala",
+    "avatar": "/avatars/chantelle.jpg",
+    "themes": [
+      "Data Analytics",
+      "Visualization"
+    ],
+    "currentFocus": "Building real-time analytics dashboard",
+    "nextUp": "Implementing export and reporting features"
+  }
+]

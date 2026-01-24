@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "activity": "User Testing Round 1",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Testing/QA",
+    "phase": "now",
+    "startDate": "2025-01-25",
+    "endDate": "2025-02-01"
+  },
+  {
+    "id": "2",
+    "activity": "System Architecture Design",
+    "pointPerson": "Bianca Magat",
+    "domain": "ERPNext",
+    "phase": "now",
+    "startDate": "2025-01-20",
+    "endDate": "2025-02-05"
+  },
+  {
+    "id": "3",
+    "activity": "Hardware Integration Setup",
+    "pointPerson": "Finomena Chang",
+    "domain": "Hardware",
+    "phase": "now",
+    "startDate": "2025-01-28",
+    "endDate": "2025-02-10"
+  },
+  {
+    "id": "4",
+    "activity": "Analytics Dashboard Development",
+    "pointPerson": "Chantelle Anggala",
+    "domain": "Custom Analytics",
+    "phase": "now",
+    "startDate": "2025-01-22",
+    "endDate": "2025-02-08"
+  },
+  {
+    "id": "5",
+    "activity": "Database Schema Implementation",
+    "pointPerson": "Bianca Magat",
+    "domain": "Data",
+    "phase": "next",
+    "startDate": "2025-02-01",
+    "endDate": "2025-02-15"
+  },
+  {
+    "id": "6",
+    "activity": "Test Case Documentation",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Testing/QA",
+    "phase": "next",
+    "startDate": "2025-02-05",
+    "endDate": "2025-02-12"
+  },
+  {
+    "id": "7",
+    "activity": "Sensor Calibration",
+    "pointPerson": "Finomena Chang",
+    "domain": "Hardware",
+    "phase": "next",
+    "startDate": "2025-02-10",
+    "endDate": "2025-02-20"
+  },
+  {
+    "id": "8",
+    "activity": "Reporting Module",
+    "pointPerson": "Chantelle Anggala",
+    "domain": "Custom Analytics",
+    "phase": "next",
+    "startDate": "2025-02-08",
+    "endDate": "2025-02-18"
+  },
+  {
+    "id": "9",
+    "activity": "User Training Materials",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Training",
+    "phase": "later",
+    "startDate": "2025-02-15",
+    "endDate": "2025-02-25"
+  },
+  {
+    "id": "10",
+    "activity": "ERPNext Module Customization",
+    "pointPerson": "Bianca Magat",
+    "domain": "ERPNext",
+    "phase": "later",
+    "startDate": "2025-02-10",
+    "endDate": "2025-02-28"
+  },
+  {
+    "id": "11",
+    "activity": "Final Integration Testing",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Testing/QA",
+    "phase": "later",
+    "startDate": "2025-02-25",
+    "endDate": "2025-03-05"
+  },
+  {
+    "id": "12",
+    "activity": "Production Hardware Deployment",
+    "pointPerson": "Finomena Chang",
+    "domain": "Hardware",
+    "phase": "later",
+    "startDate": "2025-02-28",
+    "endDate": "2025-03-10"
+  }
+]

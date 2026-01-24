@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "activity": "System Architecture Design",
+    "pointPerson": "Bianca Magat",
+    "domain": "ERPNext",
+    "startDate": "2025-01-20",
+    "endDate": "2025-02-05",
+    "status": "in-progress"
+  },
+  {
+    "id": "2",
+    "activity": "Database Schema Implementation",
+    "pointPerson": "Bianca Magat",
+    "domain": "Data",
+    "startDate": "2025-02-01",
+    "endDate": "2025-02-15",
+    "status": "upcoming"
+  },
+  {
+    "id": "3",
+    "activity": "User Testing Round 1",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Testing/QA",
+    "startDate": "2025-01-25",
+    "endDate": "2025-02-01",
+    "status": "in-progress"
+  },
+  {
+    "id": "4",
+    "activity": "Test Case Documentation",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Testing/QA",
+    "startDate": "2025-02-05",
+    "endDate": "2025-02-12",
+    "status": "upcoming"
+  },
+  {
+    "id": "5",
+    "activity": "Hardware Integration Setup",
+    "pointPerson": "Finomena Chang",
+    "domain": "Hardware",
+    "startDate": "2025-01-28",
+    "endDate": "2025-02-10",
+    "status": "in-progress"
+  },
+  {
+    "id": "6",
+    "activity": "Sensor Calibration",
+    "pointPerson": "Finomena Chang",
+    "domain": "Hardware",
+    "startDate": "2025-02-10",
+    "endDate": "2025-02-20",
+    "status": "upcoming"
+  },
+  {
+    "id": "7",
+    "activity": "Analytics Dashboard Development",
+    "pointPerson": "Chantelle Anggala",
+    "domain": "Custom Analytics",
+    "startDate": "2025-01-22",
+    "endDate": "2025-02-08",
+    "status": "in-progress"
+  },
+  {
+    "id": "8",
+    "activity": "Reporting Module",
+    "pointPerson": "Chantelle Anggala",
+    "domain": "Custom Analytics",
+    "startDate": "2025-02-08",
+    "endDate": "2025-02-18",
+    "status": "upcoming"
+  },
+  {
+    "id": "9",
+    "activity": "User Training Materials",
+    "pointPerson": "Kodi Magadia",
+    "domain": "Training",
+    "startDate": "2025-02-15",
+    "endDate": "2025-02-25",
+    "status": "upcoming"
+  },
+  {
+    "id": "10",
+    "activity": "ERPNext Module Customization",
+    "pointPerson": "Bianca Magat",
+    "domain": "ERPNext",
+    "startDate": "2025-02-10",
+    "endDate": "2025-02-28",
+    "status": "upcoming"
+  }
+]
