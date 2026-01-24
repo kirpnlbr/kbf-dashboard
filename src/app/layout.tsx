@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: 'KBF Dashboard - Thesis Project Hub',
-  description: 'A thesis project dashboard for the KBF team',
+  title: 'KBF Dashboard',
+  description: 'Thesis project dashboard for KBF Consultancy',
 };
 
 export default function RootLayout({

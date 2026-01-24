@@ -18,7 +18,7 @@ export function PrioritiesSection({ priorities }: PrioritiesSectionProps) {
       <h2 className="text-xs font-semibold text-olive-600 uppercase tracking-wide mb-4">
         Priorities
       </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
         {priorities.map((priority, index) => (
           <MemberCard key={priority.member} priority={priority} index={index} />
         ))}
