@@ -18,7 +18,7 @@ export function Tabs({ tabs, activeTab, onTabChange, children }: TabsProps) {
           <BaseTabs.Tab
             key={tab.id}
             value={tab.id}
-            className="relative px-4 py-2 text-sm font-medium rounded-md transition-colors text-olive-400 data-[selected]:text-olive-600 outline-none focus-visible:ring-2 focus-visible:ring-olive-500"
+            className="relative px-4 py-2 text-sm font-medium rounded-md transition-colors text-olive-500 data-[selected]:text-olive-700 outline-none focus-visible:ring-2 focus-visible:ring-olive-500"
           >
             {activeTab === tab.id && (
               <motion.div

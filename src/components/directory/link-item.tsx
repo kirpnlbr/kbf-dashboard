@@ -13,12 +13,12 @@ export function LinkItem({ link }: LinkItemProps) {
       href={link.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex items-center gap-2 py-1.5 text-olive-500 hover:text-olive-600 transition-colors"
+      className="group flex items-center gap-2 py-1.5 text-olive-600 hover:text-olive-700 transition-colors"
       whileHover={{ x: 4 }}
       transition={{ type: 'spring', damping: 25, stiffness: 300 }}
     >
       <motion.span
-        className="text-olive-300 group-hover:text-olive-500 transition-colors"
+        className="text-olive-400 group-hover:text-olive-600 transition-colors"
         initial={{ opacity: 0.5 }}
         whileHover={{ opacity: 1 }}
       >

@@ -21,7 +21,7 @@ export function CategoryColumn({ category, links, index }: CategoryColumnProps) 
       transition={{ delay: index * 0.08, duration: 0.3 }}
     >
       <Card className="h-full">
-        <h3 className="font-medium text-olive-600 mb-3">{category.name}</h3>
+        <h3 className="font-semibold text-olive-700 mb-3">{category.name}</h3>
         <div className="border-t border-olive-200 pt-3">
           <div className="flex flex-col gap-1">
             {sortedLinks.map((link) => (

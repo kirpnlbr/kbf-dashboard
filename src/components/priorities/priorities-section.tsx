@@ -15,7 +15,7 @@ export function PrioritiesSection({ priorities }: PrioritiesSectionProps) {
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.3, duration: 0.3 }}
     >
-      <h2 className="text-xs font-medium text-olive-400 uppercase tracking-wide mb-4">
+      <h2 className="text-xs font-semibold text-olive-600 uppercase tracking-wide mb-4">
         Priorities
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

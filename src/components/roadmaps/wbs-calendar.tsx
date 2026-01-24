@@ -50,16 +50,16 @@ export function WBSCalendar({ items }: WBSCalendarProps) {
       <div className="flex items-center justify-between px-4 py-3 border-b border-olive-200 bg-olive-50">
         <button
           onClick={() => setCurrentDate(getPrevMonth(currentDate))}
-          className="p-1 hover:bg-olive-100 rounded transition-colors text-olive-500"
+          className="p-1 hover:bg-olive-100 rounded transition-colors text-olive-600"
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
         </button>
-        <h3 className="font-medium text-olive-600">{formatMonthYear(currentDate)}</h3>
+        <h3 className="font-semibold text-olive-700">{formatMonthYear(currentDate)}</h3>
         <button
           onClick={() => setCurrentDate(getNextMonth(currentDate))}
-          className="p-1 hover:bg-olive-100 rounded transition-colors text-olive-500"
+          className="p-1 hover:bg-olive-100 rounded transition-colors text-olive-600"
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -112,7 +112,7 @@ export function WBSCalendar({ items }: WBSCalendarProps) {
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="absolute inset-0 flex items-center justify-center text-olive-400 text-sm"
+            className="absolute inset-0 flex items-center justify-center text-olive-500 text-sm"
           >
             No activities scheduled for this month
           </motion.p>

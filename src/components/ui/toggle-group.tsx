@@ -16,7 +16,7 @@ export function ToggleGroup({ options, value, onChange, label }: ToggleGroupProp
 
   return (
     <div className="flex flex-col gap-2">
-      <span className="text-xs font-medium text-olive-400 uppercase tracking-wide">{label}</span>
+      <span className="text-xs font-medium text-olive-500 uppercase tracking-wide">{label}</span>
       <div className="flex flex-wrap gap-1">
         {allOptions.map((option) => {
           const isSelected = option.id === 'all' ? value === null : value === option.id;
@@ -26,7 +26,7 @@ export function ToggleGroup({ options, value, onChange, label }: ToggleGroupProp
               onClick={() => onChange(option.id === 'all' ? null : option.id)}
               className={cn(
                 'relative px-3 py-1.5 text-sm rounded-full transition-colors outline-none focus-visible:ring-2 focus-visible:ring-olive-500',
-                isSelected ? 'text-white' : 'text-olive-500 hover:text-olive-600 bg-olive-100'
+                isSelected ? 'text-white' : 'text-olive-600 hover:text-olive-700 bg-olive-100'
               )}
             >
               {isSelected && (

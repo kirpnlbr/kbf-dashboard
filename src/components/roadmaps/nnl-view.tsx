@@ -34,8 +34,8 @@ function PhaseColumn({ phase, items, index }: PhaseColumnProps) {
     >
       <div className="flex items-center gap-2 mb-3">
         <div className={`w-2 h-2 rounded-full ${config.color}`} />
-        <h3 className="font-medium text-olive-600">{config.label}</h3>
-        <span className="text-xs text-olive-400">({items.length})</span>
+        <h3 className="font-semibold text-olive-700">{config.label}</h3>
+        <span className="text-xs text-olive-500">({items.length})</span>
       </div>
       <div className="space-y-2">
         {items.map((item, itemIndex) => (
@@ -46,20 +46,20 @@ function PhaseColumn({ phase, items, index }: PhaseColumnProps) {
             transition={{ delay: index * 0.08 + itemIndex * 0.04, duration: 0.2 }}
           >
             <Card className="p-3" hover>
-              <h4 className="text-sm font-medium text-olive-600 mb-1">{item.activity}</h4>
-              <div className="flex items-center gap-2 text-xs text-olive-400">
+              <h4 className="text-sm font-medium text-olive-700 mb-1">{item.activity}</h4>
+              <div className="flex items-center gap-2 text-xs text-olive-500">
                 <span>{getFirstName(item.pointPerson)}</span>
                 <span>&middot;</span>
                 <span>{item.domain}</span>
               </div>
-              <p className="text-xs text-olive-300 mt-1">
+              <p className="text-xs text-olive-400 mt-1">
                 {formatDateRange(item.startDate, item.endDate)}
               </p>
             </Card>
           </motion.div>
         ))}
         {items.length === 0 && (
-          <p className="text-sm text-olive-300 italic">No activities</p>
+          <p className="text-sm text-olive-400 italic">No activities</p>
         )}
       </div>
     </motion.div>

@@ -30,7 +30,7 @@ export function RoadmapsSection() {
       transition={{ delay: 0.2, duration: 0.3 }}
     >
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
-        <h2 className="text-xs font-medium text-olive-400 uppercase tracking-wide">Roadmaps</h2>
+        <h2 className="text-xs font-semibold text-olive-600 uppercase tracking-wide">Roadmaps</h2>
         <Tabs tabs={tabs} activeTab={activeTab} onTabChange={setActiveTab}>
           <></>
         </Tabs>

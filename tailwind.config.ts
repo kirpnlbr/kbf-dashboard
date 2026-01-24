@@ -19,6 +19,8 @@ const config: Config = {
           400: '#a3ad93',
           500: '#7d8a6a',
           600: '#6b7a58',
+          700: '#4a5a3a',
+          800: '#3a4830',
         },
         stone: {
           50: '#fafaf9',

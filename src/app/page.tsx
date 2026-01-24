@@ -12,9 +12,9 @@ export default function Home() {
     <main className="min-h-screen bg-olive-50 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto space-y-10">
         <Header />
-        <DirectorySection data={directoryData} />
-        <RoadmapsSection />
         <PrioritiesSection priorities={priorities} />
+        <RoadmapsSection />
+        <DirectorySection data={directoryData} />
       </div>
     </main>
   );
